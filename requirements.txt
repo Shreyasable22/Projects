@@ -1,0 +1,8 @@
+﻿streamlit
+pymupdf
+numpy
+pandas
+google-genai
+reportlab
+sentence-transformers
+faiss-cpu
