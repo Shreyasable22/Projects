@@ -1048,10 +1048,53 @@ st.markdown(
     color-scheme: light !important;
     font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif !important;
 }
-[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"], .stDeployButton, #MainMenu {
+[data-testid="stToolbar"], [data-testid="stDecoration"], .stDeployButton, #MainMenu {
     display: none !important;
     visibility: hidden !important;
     height: 0 !important;
+}
+header[data-testid="stHeader"] {
+    background: transparent !important;
+    box-shadow: none !important;
+    height: 3.25rem !important;
+    pointer-events: none !important;
+    z-index: 999990 !important;
+}
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="collapsedControl"],
+button[kind="headerNoPadding"] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    position: fixed !important;
+    top: 12px !important;
+    left: 12px !important;
+    z-index: 1000005 !important;
+    background-color: #0F172A !important;
+    color: #FFFFFF !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+    width: 38px !important;
+    height: 38px !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18) !important;
+}
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg,
+[data-testid="collapsedControl"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+}
+section[data-testid="stSidebar"][aria-expanded="true"] [data-testid="stSidebarCollapseButton"] {
+    left: auto !important;
+    right: 12px !important;
+    position: sticky !important;
+    top: 12px !important;
+    margin-left: auto !important;
 }
 .block-container {
     padding-top: 1.5rem !important;
